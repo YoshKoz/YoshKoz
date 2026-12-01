@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+<title id="title">YoshKoz terminal</title><desc id="desc">Systems tooling, hardware and automation. Build, debug, repeat.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1412"/><stop offset="1" stop-color="#101c1b"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#26473d" stroke-opacity=".23"/></pattern></defs>
+<rect x="1" y="1" width="998" height="268" rx="14" fill="url(#bg)" stroke="#31574a" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="42" rx="12" fill="#172722"/><path d="M2 44H998" stroke="#31574a"/>
+<circle cx="23" cy="23" r="5" fill="#f87171"/><circle cx="41" cy="23" r="5" fill="#fbbf24"/><circle cx="59" cy="23" r="5" fill="#4ade80"/>
+<g font-family="monospace"><text x="500" y="28" fill="#9db8ac" font-size="13" text-anchor="middle">yoshkoz@dev: ~/portfolio</text>
+<rect x="16" y="55" width="968" height="199" rx="6" fill="url(#grid)"/>
+<text x="38" y="78" fill="#78e6a1" font-size="17">$ whoami</text>
+<text x="38" y="142" fill="#dcfce7" font-size="61" font-weight="bold" letter-spacing="3">YoshKoz</text><rect x="344" y="101" width="23" height="43" fill="#4ade80"/>
+<text x="40" y="175" fill="#91d9bd" font-size="18">SYSTEMS / HARDWARE / AUTOMATION</text>
+<text x="40" y="214" fill="#9db8ac" font-size="15">build. debug. repeat.</text>
+<text x="960" y="230" text-anchor="end" fill="#78e6a1" font-size="13">[ READY ]</text></g>
+</svg>
