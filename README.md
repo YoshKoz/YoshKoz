@@ -1,52 +1,78 @@
 <div align="center">
 
-# Yoshi / YoshKoz
+<img src="assets/terminal-banner.svg" alt="YoshKoz — systems, hardware and automation" width="100%">
 
-**Systems tooling · Automation · Low-level development**
-
-Building practical software for Windows, Linux and hardware.
-
-[![GitHub](https://img.shields.io/badge/GitHub-YoshKoz-181717?style=flat-square&logo=github)](https://github.com/YoshKoz)
+[![GitHub](https://img.shields.io/badge/GitHub-YoshKoz-172722?style=flat-square&logo=github&logoColor=78e6a1)](https://github.com/YoshKoz)
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-172722?style=flat-square&logoColor=78e6a1)
+![Location](https://img.shields.io/badge/LOCATION-NETHERLANDS-172722?style=flat-square)
 
 </div>
 
+## `$ whoami`
+
+I'm a developer and systems enthusiast building practical software for Windows, Linux and hardware. I like digging into how things work, making old hardware useful again and automating repetitive tasks.
+
+```yaml
+user: YoshKoz
+focus:
+  - systems tooling
+  - automation
+  - low-level development
+  - reverse engineering
+platforms: [Windows, Linux]
+interests: [retro hardware, local-first software, local AI]
+```
+
+## `$ ls ~/toolbox`
+
+<div align="left">
+
+![Rust](https://img.shields.io/badge/Rust-172722?style=flat-square&logo=rust&logoColor=78e6a1)
+![Python](https://img.shields.io/badge/Python-172722?style=flat-square&logo=python&logoColor=78e6a1)
+![PowerShell](https://img.shields.io/badge/PowerShell-172722?style=flat-square&logo=powershell&logoColor=78e6a1)
+![C](https://img.shields.io/badge/C-172722?style=flat-square&logo=c&logoColor=78e6a1)
+![C#](https://img.shields.io/badge/C%23-172722?style=flat-square&logo=dotnet&logoColor=78e6a1)
+![Linux](https://img.shields.io/badge/Linux-172722?style=flat-square&logo=linux&logoColor=78e6a1)
+![Windows](https://img.shields.io/badge/Windows-172722?style=flat-square&logoColor=78e6a1)
+![Git](https://img.shields.io/badge/Git-172722?style=flat-square&logo=git&logoColor=78e6a1)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-172722?style=flat-square&logo=githubactions&logoColor=78e6a1)
+
+</div>
+
+## `$ tree ~/work`
+
+```text
+work/
+├── systems/      # Windows maintenance, auditing, CLI tooling
+├── hardware/     # USB protocols, retro handhelds
+├── desktop/      # Local-first applications
+└── ai/           # Local LLMs, agent workflows, benchmarks
+```
+
+| Workspace | What I explore |
+| :--- | :--- |
+| `systems/` | PowerShell automation, Linux tooling, security configuration |
+| `hardware/` | Hardware interoperability, embedded development, preservation |
+| `desktop/` | Rust and .NET applications, local data and efficient interfaces |
+| `ai/` | Local inference, reproducible benchmarks and assisted development |
+
+## `$ cat engineering-principles.txt`
+
+- Prefer practical tools over unnecessary complexity.
+- Make builds reproducible and test changes independently.
+- Keep documentation useful and workflows repeatable.
+- Learn by building, debugging and measuring.
+
+## `$ status --career`
+
+Open to systems administration, workplace support and junior developer opportunities in the Arnhem–Nijmegen region or remote.
+
+<div align="center">
+
 ---
 
-## About me
+`build. debug. repeat.`
 
-I enjoy understanding how systems work, making old hardware useful again and building tools that solve real problems. My interests span systems administration, software development, reverse engineering and local-first applications.
+[GitHub / YoshKoz](https://github.com/YoshKoz)
 
-I'm looking for a systems administration, workplace support or junior developer role in the Arnhem–Nijmegen area or remote.
-
-## Toolbox
-
-![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## What I build
-
-| Area | Focus |
-| --- | --- |
-| Systems & automation | Windows maintenance, security auditing, developer tooling |
-| Hardware & embedded | USB communication, retro handhelds, hardware interoperability |
-| Desktop applications | Local-first music and productivity software |
-| AI & developer workflows | Local language models, agent workflows, testing and benchmarking |
-
-## Engineering interests
-
-- Reproducible builds and automated tests
-- Command-line tools and efficient workflows
-- Reverse engineering and hardware preservation
-- Local-first software and practical AI automation
-
-## Get in touch
-
-Connect with me on [GitHub](https://github.com/YoshKoz).
-
-<sub>Based in the Netherlands · Open to opportunities</sub>
+</div>
