@@ -1,43 +1,52 @@
+<div align="center">
+
 # Yoshi / YoshKoz
 
-> Op zoek naar een rol in systeembeheer / werkplekbeheer of als (junior) developer, regio Arnhem-Nijmegen of remote. Looking for a sysadmin / workplace-support or (junior) developer role in the Arnhem-Nijmegen area (NL) or remote.
+**Systems tooling · Automation · Low-level development**
 
-I build tools for Windows, Linux, hardware, automation, and whatever else I happen to be experimenting with.
+Building practical software for Windows, Linux and hardware.
 
-I'm especially interested in systems tooling, reverse engineering, Rust, PowerShell, and making old or awkward hardware useful again.
+[![GitHub](https://img.shields.io/badge/GitHub-YoshKoz-181717?style=flat-square&logo=github)](https://github.com/YoshKoz)
 
-## Projects
+</div>
 
-**[KyappuTone](https://github.com/YoshKoz/KyappuTone)**
-Local-first music player for Windows 11 (C#, WinUI 3, .NET 10): library, synced lyrics, playlists, MusicBrainz tagging, internet radio, Discord presence. GPLv3, builds in CI for x64 and ARM64.
+---
 
-**[vacature-watcher](https://github.com/YoshKoz/vacature-watcher)**
-Python job-vacancy watcher for Dutch job boards: multi-source fetch, SQLite dedupe, LLM match scoring, HTML digest and notifications. Tested and linted in CI.
+## About me
 
-**[EZ-Flash II USB Flasher](https://github.com/YoshKoz/ez-flash-ii-usb-flasher)**
-Rust CLI and GUI for the EZ-Writer II / EZ-Flash II GBA cartridge flasher. Supports ROM dumping, save backup/restore, firmware loading and WinUSB/libusb.
+I enjoy understanding how systems work, making old hardware useful again and building tools that solve real problems. My interests span systems administration, software development, reverse engineering and local-first applications.
 
-**[LDACast](https://github.com/YoshKoz/LDACast)**
-Experimental user-mode LDAC audio source for Windows using a dedicated Bluetooth adapter, BTstack and libldac.
+I'm looking for a systems administration, workplace support or junior developer role in the Arnhem–Nijmegen area or remote.
 
-**[updateEverything](https://github.com/YoshKoz/updateEverything)**
-PowerShell updater for Windows package managers, developer toolchains and system components.
+## Toolbox
 
-**[shelf](https://github.com/YoshKoz/shelf)**
-Local-first Rust TUI for bookmarks and notes. Markdown files are the source of truth; SQLite provides the search index.
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**[Harmonia](https://github.com/YoshKoz/Harmonia)**
-Desktop music player built with Rust and GPUI, combining a local music library with Spotify.
+## What I build
 
-**[win-audit](https://github.com/YoshKoz/win-audit)**
-PowerShell tool for inspecting Windows security configuration and producing readable audit reports.
+| Area | Focus |
+| --- | --- |
+| Systems & automation | Windows maintenance, security auditing, developer tooling |
+| Hardware & embedded | USB communication, retro handhelds, hardware interoperability |
+| Desktop applications | Local-first music and productivity software |
+| AI & developer workflows | Local language models, agent workflows, testing and benchmarking |
 
-## Smaller things
+## Engineering interests
 
-- [twelve-angry-agents](https://github.com/YoshKoz/twelve-angry-agents) — 12 LLM jurors deliberate a murder case, visual-novel UI with TTS
-- [funda-scorer](https://github.com/YoshKoz/funda-scorer) — Chrome extension that scores and ranks Funda listings
-- [mtgRulesAgent](https://github.com/YoshKoz/mtgRulesAgent) — local RAG MCP server for Magic: The Gathering rules
-- [poker-trainer-racket](https://github.com/YoshKoz/poker-trainer-racket) — Racket GUI poker trainer with hand-history import
-- [steam-similar-games](https://github.com/YoshKoz/steam-similar-games) — find Steam games by shared tags
+- Reproducible builds and automated tests
+- Command-line tools and efficient workflows
+- Reverse engineering and hardware preservation
+- Local-first software and practical AI automation
 
-Most of these started because I wanted something for my own machine and couldn't find quite what I wanted.
+## Get in touch
+
+Connect with me on [GitHub](https://github.com/YoshKoz).
+
+<sub>Based in the Netherlands · Open to opportunities</sub>
