@@ -29,6 +29,12 @@ Desktop music player built with Rust and GPUI, combining a local music library w
 **[win-audit](https://github.com/YoshKoz/win-audit)**
 PowerShell tool for inspecting Windows security configuration and producing readable audit reports.
 
+**[windows-homelab-monitoring](https://github.com/YoshKoz/windows-homelab-monitoring)**
+Native Prometheus + Grafana monitoring for a Windows 11 workstation and a local llama.cpp LLM server: GPU/LLM exporter, alerts and dashboards.
+
+**[ai-token-dashboard](https://github.com/YoshKoz/ai-token-dashboard)**
+Rust TUI showing live token and quota usage across Claude Code, OpenCode, Gemini CLI and Codex.
+
 ## Smaller things
 
 - [twelve-angry-agents](https://github.com/YoshKoz/twelve-angry-agents) — 12 LLM jurors deliberate a murder case, visual-novel UI with TTS
