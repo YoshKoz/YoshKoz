@@ -39,6 +39,34 @@ interests: [retro hardware, local-first software, local AI]
 
 </div>
 
+## `$ ls ~/projects`
+
+| Project | What it is |
+| :--- | :--- |
+| [KyappuTone](https://github.com/YoshKoz/KyappuTone) | Local-first music player for Windows 11 (C#, WinUI 3, .NET 10). GPLv3, CI for x64 and ARM64 |
+| [EZ-Flash II USB Flasher](https://github.com/YoshKoz/ez-flash-ii-usb-flasher) | Rust CLI and GUI for the EZ-Writer II / EZ-Flash II GBA flasher: ROM dump, save backup, WinUSB/libusb |
+| [updateEverything](https://github.com/YoshKoz/updateEverything) | PowerShell updater for Windows package managers, toolchains and system components |
+| [win-audit](https://github.com/YoshKoz/win-audit) | PowerShell security-configuration audit for Windows 10/11 with HTML, JSON and text reports |
+| [windows-homelab-monitoring](https://github.com/YoshKoz/windows-homelab-monitoring) | Native Prometheus + Grafana stack for a Windows workstation and local LLM server |
+| [LDACast](https://github.com/YoshKoz/LDACast) | Experimental user-mode LDAC Bluetooth audio source for Windows (BTstack, libldac) |
+| [ai-token-dashboard](https://github.com/YoshKoz/ai-token-dashboard) | Rust TUI for live token and quota usage across AI coding CLIs |
+| [shelf](https://github.com/YoshKoz/shelf) | Local-first Rust TUI for bookmarks and notes, Markdown as source of truth |
+| [Harmonia](https://github.com/YoshKoz/Harmonia) | Rust + GPUI desktop music player combining a local library with Spotify |
+| [GhidraLens](https://github.com/YoshKoz/GhidraLens) | WinUI 3 front-end for Ghidra, driven through the GhidraMCP HTTP API |
+
+<details>
+<summary>Smaller things</summary>
+
+- [twelve-angry-agents](https://github.com/YoshKoz/twelve-angry-agents) — 12 LLM jurors deliberate a murder case, visual-novel UI with TTS
+- [funda-scorer](https://github.com/YoshKoz/funda-scorer) — browser extension that scores and ranks Funda listings
+- [mtgRulesAgent](https://github.com/YoshKoz/mtgRulesAgent) — local RAG MCP server for Magic: The Gathering rules
+- [poker-trainer-racket](https://github.com/YoshKoz/poker-trainer-racket) — Racket GUI poker trainer with hand-history import
+- [steam-similar-games](https://github.com/YoshKoz/steam-similar-games) — find Steam games by shared tags
+- [geartowns-miyoo-toolkit](https://github.com/YoshKoz/geartowns-miyoo-toolkit) — FM Towns libretro core on the Miyoo Mini Plus
+- [nullsector](https://github.com/YoshKoz/nullsector) — thermal-sensor infiltration simulator in Godot 4
+
+</details>
+
 ## `$ tree ~/work`
 
 ```text
