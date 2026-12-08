@@ -11,9 +11,6 @@ I'm especially interested in systems tooling, reverse engineering, Rust, PowerSh
 **[KyappuTone](https://github.com/YoshKoz/KyappuTone)**
 Local-first music player for Windows 11 (C#, WinUI 3, .NET 10): library, synced lyrics, playlists, MusicBrainz tagging, internet radio, Discord presence. GPLv3, builds in CI for x64 and ARM64.
 
-**[vacature-watcher](https://github.com/YoshKoz/vacature-watcher)**
-Python job-vacancy watcher for Dutch job boards: multi-source fetch, SQLite dedupe, LLM match scoring, HTML digest and notifications. Tested and linted in CI.
-
 **[EZ-Flash II USB Flasher](https://github.com/YoshKoz/ez-flash-ii-usb-flasher)**
 Rust CLI and GUI for the EZ-Writer II / EZ-Flash II GBA cartridge flasher. Supports ROM dumping, save backup/restore, firmware loading and WinUSB/libusb.
 
